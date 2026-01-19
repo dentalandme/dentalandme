@@ -1,0 +1,17 @@
+dentalandme/
+  package.json
+  next.config.js
+  postcss.config.js
+  tailwind.config.js
+  app/
+    globals.css
+    layout.js
+    page.js
+    services/
+      page.js
+    about/
+      page.js
+    insights/
+      page.js
+  public/
+    (optional images later)
